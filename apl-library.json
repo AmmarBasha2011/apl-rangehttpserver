@@ -1,20 +1,20 @@
 {
-  "name": "rangehttpserver",
-  "package": "rangehttpserver",
-  "version": "1.0.0",
-  "title": "مكتبة rangehttpserver — مكتبة RangeHTTPServer للغة APL للغة APL",
-  "description": "مكتبة RangeHTTPServer للغة APL. كلمات عربية للغة APL تلف حزمة RangeHTTPServer.",
-  "entry": "rangehttpserver_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rangehttpserver"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rangehttpserver"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rangehttpserver"
+ "name": "rangehttpserver",
+ "package": "rangehttpserver",
+ "version": "1.0.0",
+ "title": "مكتبة rangehttpserver للغة APL",
+ "description": "مكتبة RangeHTTPServer للغة APL. كلمات عربية للغة APL تلف حزمة RangeHTTPServer.",
+ "entry": "rangehttpserver_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rangehttpserver"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rangehttpserver"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rangehttpserver"
 }
