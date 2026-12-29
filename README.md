@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة rangehttpserver للغة APL
 
 مكتبة RangeHTTPServer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `RangeHTTPServer`.
